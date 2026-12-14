@@ -1,0 +1,17 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# 个人独立词库（挂载于 rime_ice.dict.yaml 的 import_tables 末尾）
+# 格式：词条<Tab>全拼（空格分隔）<Tab>权重（可选，默认较高以确保优先）
+
+---
+name: my_personal
+version: "2026-12-13"
+sort: by_weight
+...
+
+卡词	ka ci	100000
+提示词	ti shi ci	100000
+智能体	zhi neng ti	100000
+上下文	shang xia wen	100000
+工作流	gong zuo liu	100000

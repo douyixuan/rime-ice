@@ -5,6 +5,7 @@ dist/
 
 build/
 sync/
+*.gram
 *.userdb/
 installation.yaml
 user.yaml
